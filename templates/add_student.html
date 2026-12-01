@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Student - DevOpsify</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container form-container">
+    <h1>Add New Student</h1>
+
+    <form method="POST">
+        <label>Student Name</label>
+        <input type="text" name="name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" required>
+
+        <label>Department</label>
+        <select name="department" required>
+            <option value="">Select Department</option>
+            <option value="MCA">MCA</option>
+            <option value="BCA">BCA</option>
+            <option value="MBA">MBA</option>
+            <option value="MSc">MSc</option>
+        </select>
+
+        <label>Registration Number</label>
+        <input type="text" name="registration_number" required>
+
+        <button type="submit" class="btn">Save Student</button>
+    </form>
+
+    <a href="{{ url_for('index') }}">Back to Dashboard</a>
+</div>
+
+</body>
+</html>
